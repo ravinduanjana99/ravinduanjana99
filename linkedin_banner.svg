@@ -1,150 +1,153 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1584 396" width="1584" height="396">
   <defs>
-    <!-- Dark & White Background Gradient -->
+    <!-- Deep Obsidian Slate Background Gradient -->
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#04060A"/>
-      <stop offset="50%" stop-color="#0B0F17"/>
-      <stop offset="100%" stop-color="#111622"/>
+      <stop offset="0%" stop-color="#05070D"/>
+      <stop offset="50%" stop-color="#080C16"/>
+      <stop offset="100%" stop-color="#0E1322"/>
     </linearGradient>
 
     <!-- Subtle Ambient Lighting -->
-    <radialGradient id="glow-light" cx="80%" cy="20%" r="60%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+    <radialGradient id="glow-light" cx="75%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.06"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </radialGradient>
 
     <!-- Grid Pattern -->
     <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#21262D" stroke-width="0.7" stroke-opacity="0.35"/>
-      <circle cx="36" cy="36" r="0.9" fill="#FFFFFF" fill-opacity="0.25"/>
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1E2638" stroke-width="0.65" stroke-opacity="0.4"/>
+      <circle cx="36" cy="36" r="0.8" fill="#FFFFFF" fill-opacity="0.2"/>
     </pattern>
 
-    <!-- Code Card Border Gradient -->
+    <!-- Card Border Gradient -->
     <linearGradient id="cardBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#30363D" stop-opacity="0.2"/>
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#30363D" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#161B22" stop-opacity="0.2"/>
     </linearGradient>
 
-    <linearGradient id="lineAccent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#30363D"/>
+    <!-- Hairline Gradient -->
+    <linearGradient id="hairline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#30363D" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#161B22" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
   <style>
-    .font-title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 44px; font-weight: 800; fill: #FFFFFF; letter-spacing: -0.5px; }
+    .font-title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 46px; font-weight: 800; fill: #FFFFFF; letter-spacing: -0.5px; }
     .font-mono { font-family: 'JetBrains Mono', 'SF Mono', Consolas, Monaco, monospace; }
     .font-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
   </style>
 
-  <!-- 1. Background -->
+  <!-- 1. Background Layers -->
   <rect width="1584" height="396" fill="url(#bg)"/>
   <rect width="1584" height="396" fill="url(#glow-light)"/>
   <rect width="1584" height="396" fill="url(#grid)"/>
 
-  <!-- 2. Decorative Code Card on the Right (x=1150) -->
-  <g transform="translate(1150, 48)">
-    <rect width="380" height="212" rx="12" fill="#06090F" stroke="url(#cardBorder)" stroke-width="1.2"/>
+  <!-- 2. Minimalist Code Card on Right (x=1080) -->
+  <g transform="translate(1080, 48)">
+    <rect width="424" height="220" rx="10" fill="#070A12" stroke="url(#cardBorder)" stroke-width="1"/>
     <!-- Window controls -->
-    <circle cx="22" cy="20" r="4" fill="#FFFFFF" opacity="0.3"/>
-    <circle cx="36" cy="20" r="4" fill="#FFFFFF" opacity="0.3"/>
-    <circle cx="50" cy="20" r="4" fill="#FFFFFF" opacity="0.3"/>
-    <text x="74" y="24" class="font-mono" font-size="11" fill="#8B949E">engineer.json</text>
+    <circle cx="22" cy="20" r="4" fill="#FFFFFF" opacity="0.25"/>
+    <circle cx="36" cy="20" r="4" fill="#FFFFFF" opacity="0.25"/>
+    <circle cx="50" cy="20" r="4" fill="#FFFFFF" opacity="0.25"/>
+    <text x="74" y="24" class="font-mono" font-size="11" fill="#8B949E">ravindu.config.ts</text>
 
-    <!-- JSON Specs -->
-    <text x="24" y="60" class="font-mono" font-size="11.5" fill="#8B949E">{</text>
-    <text x="40" y="84" class="font-mono" font-size="11.5" fill="#C9D1D9">
-      "name": <tspan fill="#FFFFFF">"Ravindu Anjana"</tspan>,
+    <!-- Code Body -->
+    <text x="24" y="58" class="font-mono" font-size="11.5" fill="#8B949E"><tspan fill="#E6EDF3">export const</tspan> profile = {</text>
+    <text x="40" y="82" class="font-mono" font-size="11.5" fill="#8B949E">
+      name: <tspan fill="#FFFFFF">"Ravindu Anjana"</tspan>,
     </text>
-    <text x="40" y="108" class="font-mono" font-size="11.5" fill="#C9D1D9">
-      "role": <tspan fill="#FFFFFF">"Full-Stack / AI Engineer"</tspan>,
+    <text x="40" y="106" class="font-mono" font-size="11.5" fill="#8B949E">
+      discipline: <tspan fill="#FFFFFF">"Full-Stack &amp; AI Systems"</tspan>,
     </text>
-    <text x="40" y="132" class="font-mono" font-size="11.5" fill="#C9D1D9">
-      "stack": [<tspan fill="#FFFFFF">"React"</tspan>, <tspan fill="#FFFFFF">"FastAPI"</tspan>, <tspan fill="#FFFFFF">"ML/CV"</tspan>],
+    <text x="40" y="130" class="font-mono" font-size="11.5" fill="#8B949E">
+      primaryStack: [<tspan fill="#FFFFFF">"React"</tspan>, <tspan fill="#FFFFFF">"FastAPI"</tspan>, <tspan fill="#FFFFFF">"OpenCV"</tspan>],
     </text>
-    <text x="40" y="156" class="font-mono" font-size="11.5" fill="#C9D1D9">
-      "internship": <tspan fill="#FFFFFF">"Sri Lanka Telecom"</tspan>,
+    <text x="40" y="154" class="font-mono" font-size="11.5" fill="#8B949E">
+      experience: <tspan fill="#FFFFFF">"Sri Lanka Telecom (AI/ML)"</tspan>,
     </text>
-    <text x="40" y="180" class="font-mono" font-size="11.5" fill="#C9D1D9">
-      "status": <tspan fill="#58A6FF">"Open to Work"</tspan>
+    <text x="40" y="178" class="font-mono" font-size="11.5" fill="#8B949E">
+      status: <tspan fill="#FFFFFF">"Open to Opportunities"</tspan>
     </text>
-    <text x="24" y="202" class="font-mono" font-size="11.5" fill="#8B949E">}</text>
+    <text x="24" y="202" class="font-mono" font-size="11.5" fill="#8B949E">} as const;</text>
   </g>
 
-  <!-- 3. Left / Center Content (Left margin safe zone x=440 for LinkedIn avatar) -->
+  <!-- 3. Left Content Column (x=80) -->
   
   <!-- Role Pill -->
-  <g transform="translate(440, 46)">
-    <rect width="250" height="28" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-    <circle cx="16" cy="14" r="4" fill="#FFFFFF"/>
-    <text x="30" y="19" class="font-mono" font-size="12" font-weight="600" fill="#E6EDF3" letter-spacing="1">FULL-STACK / AI ENGINEER</text>
+  <g transform="translate(80, 46)">
+    <rect width="260" height="28" rx="14" fill="#121722" stroke="#252D3D" stroke-width="1"/>
+    <circle cx="16" cy="14" r="3.5" fill="#FFFFFF"/>
+    <text x="28" y="19" class="font-mono" font-size="11.5" font-weight="600" fill="#E6EDF3" letter-spacing="1">FULL-STACK &amp; AI ENGINEER</text>
   </g>
 
   <!-- Name -->
-  <text x="440" y="126" class="font-title">RAVINDU ANJANA</text>
+  <text x="80" y="128" class="font-title">RAVINDU ANJANA</text>
 
   <!-- Value Statement -->
-  <text x="440" y="166" class="font-sans" font-size="17" font-weight="500" fill="#8B949E">
-    React.js &amp; Mobile &nbsp;•&nbsp; Python &amp; FastAPI &nbsp;•&nbsp; End-to-End AI/ML Systems
+  <text x="80" y="168" class="font-sans" font-size="17" font-weight="400" fill="#8B949E">
+    React.js &amp; Mobile &nbsp;•&nbsp; Python &amp; FastAPI &nbsp;•&nbsp; End-to-End AI/ML Pipelines
   </text>
 
-  <!-- Tech Arsenal Chips (Real Verified Stack) -->
-  <g transform="translate(440, 196)">
+  <!-- Tech Arsenal Chips -->
+  <g transform="translate(80, 200)">
     <!-- Chip 1: React / Native -->
-    <rect x="0" y="0" width="138" height="28" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <rect x="0" y="0" width="138" height="28" rx="6" fill="#0F1420" stroke="#212838" stroke-width="1"/>
     <circle cx="14" cy="14" r="3" fill="#FFFFFF"/>
     <text x="26" y="19" class="font-mono" font-size="12" fill="#E6EDF3">React / Native</text>
 
     <!-- Chip 2: Python / FastAPI -->
-    <rect x="148" y="0" width="150" height="28" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <rect x="148" y="0" width="150" height="28" rx="6" fill="#0F1420" stroke="#212838" stroke-width="1"/>
     <circle cx="162" cy="14" r="3" fill="#FFFFFF"/>
     <text x="174" y="19" class="font-mono" font-size="12" fill="#E6EDF3">Python / FastAPI</text>
 
     <!-- Chip 3: TypeScript -->
-    <rect x="308" y="0" width="112" height="28" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <rect x="308" y="0" width="112" height="28" rx="6" fill="#0F1420" stroke="#212838" stroke-width="1"/>
     <circle cx="322" cy="14" r="3" fill="#FFFFFF"/>
     <text x="334" y="19" class="font-mono" font-size="12" fill="#E6EDF3">TypeScript</text>
 
     <!-- Chip 4: Node / Express -->
-    <rect x="430" y="0" width="135" height="28" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <rect x="430" y="0" width="135" height="28" rx="6" fill="#0F1420" stroke="#212838" stroke-width="1"/>
     <circle cx="444" cy="14" r="3" fill="#FFFFFF"/>
     <text x="456" y="19" class="font-mono" font-size="12" fill="#E6EDF3">Node / Express</text>
 
     <!-- Chip 5: Computer Vision -->
-    <rect x="575" y="0" width="130" height="28" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <rect x="575" y="0" width="130" height="28" rx="6" fill="#0F1420" stroke="#212838" stroke-width="1"/>
     <circle cx="589" cy="14" r="3" fill="#FFFFFF"/>
     <text x="601" y="19" class="font-mono" font-size="12" fill="#E6EDF3">OpenCV / ML</text>
   </g>
 
-  <!-- Credentials Bar -->
-  <g transform="translate(440, 246)">
+  <!-- Credentials Line -->
+  <g transform="translate(80, 252)">
     <!-- SLT Badge -->
-    <rect x="0" y="0" width="225" height="26" rx="6" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
-    <text x="12" y="18" class="font-sans" font-size="12" font-weight="600" fill="#E6EDF3">🏢 Ex-SLT AI/ML Intern</text>
+    <rect x="0" y="0" width="220" height="26" rx="6" fill="#0D111A" stroke="#212838" stroke-width="0.8"/>
+    <text x="12" y="18" class="font-sans" font-size="12" font-weight="500" fill="#E6EDF3">🏢 Ex-SLT AI/ML Intern</text>
 
     <!-- Expo Badge -->
-    <rect x="235" y="0" width="265" height="26" rx="6" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
-    <text x="247" y="18" class="font-sans" font-size="12" font-weight="600" fill="#E6EDF3">🇱🇰 National AI Expo 2025</text>
+    <rect x="230" y="0" width="260" height="26" rx="6" fill="#0D111A" stroke="#212838" stroke-width="0.8"/>
+    <text x="242" y="18" class="font-sans" font-size="12" font-weight="500" fill="#E6EDF3">🇱🇰 National AI Expo 2025</text>
 
     <!-- Degree Badge -->
-    <rect x="510" y="0" width="230" height="26" rx="6" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
-    <text x="522" y="18" class="font-sans" font-size="12" font-weight="600" fill="#E6EDF3">🎓 B.Sc. Electronics &amp; CS</text>
+    <rect x="500" y="0" width="230" height="26" rx="6" fill="#0D111A" stroke="#212838" stroke-width="0.8"/>
+    <text x="512" y="18" class="font-sans" font-size="12" font-weight="500" fill="#E6EDF3">🎓 B.Sc. Electronics &amp; CS</text>
   </g>
 
   <!-- Dividing Line -->
-  <line x1="440" y1="298" x2="1530" y2="298" stroke="#21262D" stroke-width="1"/>
-  <line x1="440" y1="298" x2="680" y2="298" stroke="url(#lineAccent)" stroke-width="2"/>
+  <line x1="80" y1="304" x2="1504" y2="304" stroke="#161B26" stroke-width="1"/>
+  <line x1="80" y1="304" x2="420" y2="304" stroke="url(#hairline)" stroke-width="2"/>
 
   <!-- Contacts Row -->
-  <g transform="translate(440, 332)">
+  <g transform="translate(80, 340)">
     <g transform="translate(0, 0)">
-      <text x="0" y="15" class="font-mono" font-size="12.5" fill="#C9D1D9">github.com/ravinduanjana99</text>
+      <text x="0" y="14" class="font-mono" font-size="12" fill="#8B949E">github.com/ravinduanjana99</text>
     </g>
     <g transform="translate(260, 0)">
-      <text x="0" y="15" class="font-mono" font-size="12.5" fill="#C9D1D9">anjanaravindu0224@gmail.com</text>
+      <text x="0" y="14" class="font-mono" font-size="12" fill="#8B949E">anjanaravindu0224@gmail.com</text>
     </g>
     <g transform="translate(560, 0)">
-      <text x="0" y="15" class="font-sans" font-size="12.5" fill="#8B949E">Colombo, Sri Lanka</text>
+      <text x="0" y="14" class="font-sans" font-size="12" fill="#8B949E">Colombo, Sri Lanka</text>
     </g>
   </g>
 </svg>
