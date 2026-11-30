@@ -88,7 +88,7 @@
 
   <!-- Value Statement -->
   <text x="80" y="168" class="font-sans" font-size="17" font-weight="400" fill="#8B949E">
-    React.js &amp; Mobile &nbsp;•&nbsp; Python &amp; FastAPI &nbsp;•&nbsp; End-to-End AI/ML Pipelines
+    React.js &amp; Mobile &#160;•&#160; Python &amp; FastAPI &#160;•&#160; End-to-End AI/ML Pipelines
   </text>
 
   <!-- Tech Arsenal Chips -->
