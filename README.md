@@ -27,13 +27,22 @@
 
 <br/>
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/ravinduanjana99/ravinduanjana99/main/coding_slide.gif" width="340" alt="Coding Animation" />
-</div>
-
-<br/>
-
-> **Full-Stack &amp; AI Systems Engineer** specialized in architecting reactive **React / React Native** client applications, high-throughput **FastAPI / Python** services, and end-to-end **AI/ML pipelines**. Previously interned at **Sri Lanka Telecom**, engineering a real-time iOS emotion recognition application showcased live at the **National AI Expo 2025**. Dedicated to clean architecture, measurable performance, and shipping reliable machine intelligence into production.
+<table width="100%">
+<tr>
+<td width="38%" align="center" valign="middle">
+  <img src="https://raw.githubusercontent.com/ravinduanjana99/ravinduanjana99/main/coding_slide.gif" width="300" alt="Coding Animation" />
+</td>
+<td width="62%" valign="middle">
+  <h3>Hi, I'm Ravindu 👋</h3>
+  <p>
+    <b>Full-Stack &amp; AI Systems Engineer</b> specialized in architecting reactive <b>React / React Native</b> client applications, high-throughput <b>FastAPI / Python</b> services, and end-to-end <b>AI/ML pipelines</b>.
+  </p>
+  <p>
+    Previously interned at <b>Sri Lanka Telecom</b>, engineering a real-time iOS emotion recognition application showcased live at the <b>National AI Expo 2025</b>. Dedicated to clean architecture, measurable performance, and shipping reliable machine intelligence into production.
+  </p>
+</td>
+</tr>
+</table>
 
 <br/>
 
