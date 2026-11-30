@@ -27,22 +27,15 @@
 
 <br/>
 
-<table width="100%">
-<tr>
-<td width="38%" align="center" valign="middle">
-  <img src="https://raw.githubusercontent.com/ravinduanjana99/ravinduanjana99/main/coding_slide.gif" width="300" alt="Coding Animation" />
-</td>
-<td width="62%" valign="middle">
-  <h3>Hi, I'm Ravindu 👋</h3>
-  <p>
-    <b>Full-Stack &amp; AI Systems Engineer</b> specialized in architecting reactive <b>React / React Native</b> client applications, high-throughput <b>FastAPI / Python</b> services, and end-to-end <b>AI/ML pipelines</b>.
-  </p>
-  <p>
-    Previously interned at <b>Sri Lanka Telecom</b>, engineering a real-time iOS emotion recognition application showcased live at the <b>National AI Expo 2025</b>. Dedicated to clean architecture, measurable performance, and shipping reliable machine intelligence into production.
-  </p>
-</td>
-</tr>
-</table>
+<img align="right" width="32%" src="https://raw.githubusercontent.com/ravinduanjana99/ravinduanjana99/main/coding_slide.gif" alt="Coding Slide Animation" />
+
+### Hi, I'm Ravindu 👋
+
+**Full-Stack &amp; AI Systems Engineer** specialized in architecting reactive **React / React Native** client applications, high-throughput **FastAPI / Python** services, and end-to-end **AI/ML pipelines**. 
+
+Previously interned at **Sri Lanka Telecom**, engineering a real-time iOS emotion recognition application showcased live at the **National AI Expo 2025**. Dedicated to clean architecture, measurable performance, and shipping reliable machine intelligence into production.
+
+<br clear="both"/>
 
 <br/>
 
@@ -58,18 +51,24 @@
 <br/>
 
 <div align="center">
-<table cellpadding="8">
+<table width="100%">
 <tr>
-<td align="right" width="170"><b><code>FRONTEND &amp; MOBILE</code></b></td>
-<td><img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,threejs,html,css&theme=dark&perline=8" alt="Frontend &amp; Mobile" /></td>
+<td align="center">
+  <b><code>FRONTEND &amp; MOBILE</code></b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,threejs,html,css&theme=dark" alt="Frontend &amp; Mobile" />
+</td>
 </tr>
 <tr>
-<td align="right" width="170"><b><code>BACKEND &amp; DATA</code></b></td>
-<td><img src="https://skillicons.dev/icons?i=python,fastapi,flask,nodejs,express,mongodb,postgres,mysql&theme=dark&perline=8" alt="Backend &amp; Databases" /></td>
+<td align="center">
+  <b><code>BACKEND &amp; DATA</code></b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,nodejs,express,mongodb,postgres,mysql&theme=dark" alt="Backend &amp; Databases" />
+</td>
 </tr>
 <tr>
-<td align="right" width="170"><b><code>AI/ML &amp; TOOLING</code></b></td>
-<td><img src="https://skillicons.dev/icons?i=opencv,tensorflow,figma,blender,git,postman&theme=dark&perline=8" alt="AI/ML &amp; Tools" /></td>
+<td align="center">
+  <b><code>AI/ML &amp; TOOLING</code></b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=opencv,tensorflow,figma,blender,git,postman&theme=dark" alt="AI/ML &amp; Tools" />
+</td>
 </tr>
 </table>
 
@@ -184,7 +183,6 @@
 <div align="center">
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ravinduanjana99&theme=github_dark" height="155" alt="Top Languages by Repo" />
-&nbsp;&nbsp;
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ravinduanjana99&theme=github_dark" height="155" alt="Most Commit Language" />
 
 </div>
