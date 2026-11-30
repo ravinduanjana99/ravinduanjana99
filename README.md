@@ -27,6 +27,12 @@
 
 <br/>
 
+<div align="center">
+  <img src="coding_slide.gif" width="320" alt="Coding Animation" />
+</div>
+
+<br/>
+
 > **Full-Stack &amp; AI Systems Engineer** specialized in architecting reactive **React / React Native** client applications, high-throughput **FastAPI / Python** services, and end-to-end **AI/ML pipelines**. Previously interned at **Sri Lanka Telecom**, engineering a real-time iOS emotion recognition application showcased live at the **National AI Expo 2025**. Dedicated to clean architecture, measurable performance, and shipping reliable machine intelligence into production.
 
 <br/>
