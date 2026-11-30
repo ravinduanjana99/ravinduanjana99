@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Hero Banner -->
-<img src="linkedin_banner.svg" width="100%" alt="Ravindu Anjana — Full-Stack &amp; AI Systems Engineer" />
+<img src="https://raw.githubusercontent.com/ravinduanjana99/ravinduanjana99/main/linkedin_banner.png" width="100%" alt="Ravindu Anjana — Full-Stack &amp; AI Systems Engineer" />
 
 <br/><br/>
 
@@ -28,7 +28,7 @@
 <br/>
 
 <div align="center">
-  <img src="coding_slide.gif" width="320" alt="Coding Animation" />
+  <img src="https://raw.githubusercontent.com/ravinduanjana99/ravinduanjana99/main/coding_slide.gif" width="340" alt="Coding Animation" />
 </div>
 
 <br/>
