@@ -117,17 +117,75 @@ Previously interned at **Sri Lanka Telecom**, engineering a real-time iOS emotio
 
 <br/>
 
-| System | Architecture &amp; Stack | Focus &amp; Highlights |
-| :--- | :--- | :--- |
-| [**AERIX**](https://github.com/ravinduanjana99/aerix-ai) <br/> <sub>RAG AI Assistant</sub> | `React` `FastAPI` `FAISS` `LLAMA-4` `MongoDB` | PDF-grounded semantic search engine with multi-turn conversational memory and a custom dark UI. |
-| [**Learnly Adventures**](https://github.com/ravinduanjana99/LMS-React-Native-an-Express-Js-App) <br/> <sub>Gamified Mobile LMS</sub> | `React Native` `TypeScript` `Express.js` `MySQL` `AsyncStorage` | Kid-friendly gamified learning platform with interactive math quizzes, dinosaur streak mascot, rewards engine &amp; modular decoupled service layer (`ILMSService`). |
-| [**LankaLens**](https://github.com/ravinduanjana99/LankaLens) <br/> <sub>AI Landmark Explorer</sub> | `React Native` `FastAPI` `Gemini 2.5` `gTTS` | Converts landmark photographs into 45-second narrated spatial audio documentaries. |
-| [**Hand-Driven Character Animation**](https://github.com/ravinduanjana99/Real-Time-Hand-Driven-Character-Animation) <br/> <sub>Markerless Motion Capture</sub> | `Python` `MediaPipe` `Blender API` `UDP` | Real-time markerless motion capture streaming hand gestures into Blender with zero special hardware. |
-| [**Minority Report Board**](https://github.com/ravinduanjana99/Minority-Report-Style-Virtual-Webcam) <br/> <sub>Virtual Webcam Canvas</sub> | `Python` `OpenCV` `MediaPipe` | Gesture-controlled canvas allowing users to pinch, drag, scale, and manipulate digital assets in air. |
-| [**AI Shadow Duel**](https://github.com/ravinduanjana99/AI-Shadow-Duel-Hand-Gesture-Spell-Casting) <br/> <sub>Gesture Spell Caster</sub> | `Python` `OpenCV` `MediaPipe` | Interactive vision combat game recognizing dynamic hand poses for spell casting. |
-| [**Voice-Controlled Slides**](https://github.com/ravinduanjana99/voice_controlled_slides) <br/> <sub>Speech-Driven Presenter</sub> | `Python` `Vosk` `PyAutoGUI` | Offline, private, hands-free slide navigation driven by low-latency local speech recognition. |
-| [**AI Job Tracker**](https://github.com/ravinduanjana99) <br/> <sub>Resume &amp; Application Analyzer</sub> | `MERN` `JWT` `Groq API` | JWT authentication, automated AI resume feedback, and MongoDB aggregation analytics. |
-| [**Personal Portfolio**](https://github.com/ravinduanjana99/Personal-Portfolio) <br/> <sub>Interactive Developer Space</sub> | `React.js` `Node.js` `CSS Modules` | Personal responsive portfolio showcasing engineering projects, interactive demos, and contact channels. |
+#### 01 · [**AERIX — RAG AI Assistant**](https://github.com/ravinduanjana99/aerix-ai)
+`React` &nbsp;·&nbsp; `FastAPI` &nbsp;·&nbsp; `FAISS` &nbsp;·&nbsp; `LLAMA-4` &nbsp;·&nbsp; `MongoDB`
+- **The Idea:** A Retrieval-Augmented Generation (RAG) assistant that grounds LLM responses directly in user-uploaded PDFs with multi-turn conversational memory and a custom dark UI.
+- **Problem Solved:** Eliminates generic LLM hallucinations and tedious manual searching across dense documents by indexing semantic chunks in FAISS for instant, context-aware answers.
+- **Why It Matters:** Demonstrates production-ready RAG architecture—combining vector similarity search, fast inference, and persistent conversation state so users can trust AI answers over their own files.
+
+---
+
+#### 02 · [**Learnly Adventures — Gamified Mobile LMS**](https://github.com/ravinduanjana99/LMS-React-Native-an-Express-Js-App)
+`React Native` &nbsp;·&nbsp; `TypeScript` &nbsp;·&nbsp; `Express.js` &nbsp;·&nbsp; `MySQL` &nbsp;·&nbsp; `AsyncStorage`
+- **The Idea:** A kid-friendly, gamified Learning Management System mobile app featuring visual math quizzes, a dinosaur streak mascot, rewards/badges, an interactive story library, and an activity calendar.
+- **Problem Solved:** Bridges the engagement gap in early-childhood digital learning while solving offline-to-online backend migration via a decoupled `ILMSService` layer (`LocalLMSService` → `RemoteLMSServiceStub`) with zero UI rewrites.
+- **Why It Matters:** Showcases clean mobile architecture—strict TypeScript domain modeling, 1:1 relational MySQL schema parity, and swap-ready persistence that keeps learners motivated and codebases maintainable.
+
+---
+
+#### 03 · [**LankaLens — AI Landmark Explorer**](https://github.com/ravinduanjana99/LankaLens)
+`React Native` &nbsp;·&nbsp; `FastAPI` &nbsp;·&nbsp; `Gemini 2.5` &nbsp;·&nbsp; `gTTS`
+- **The Idea:** A mobile visual-to-audio travel companion that converts landmark photographs into 45-second narrated spatial audio documentaries.
+- **Problem Solved:** Replaces static, text-heavy travel guides and fragmented web searches with instant, hands-free multimodal storytelling on the go.
+- **Why It Matters:** Combines multimodal vision-language reasoning with low-friction speech synthesis to make cultural and historical exploration accessible in real time.
+
+---
+
+#### 04 · [**Hand-Driven Character Animation — Markerless Mocap**](https://github.com/ravinduanjana99/Real-Time-Hand-Driven-Character-Animation)
+`Python` &nbsp;·&nbsp; `MediaPipe` &nbsp;·&nbsp; `Blender API` &nbsp;·&nbsp; `UDP`
+- **The Idea:** A real-time markerless motion capture pipeline that tracks hand landmarks via a standard webcam and streams joint data over UDP directly into Blender rigs.
+- **Problem Solved:** Removes the high cost, calibration overhead, and specialized hardware requirements of traditional mocap gloves or optical tracking suits.
+- **Why It Matters:** Lowers the barrier to entry for indie 3D animators and technical artists, proving low-latency computer vision can drive real-time 3D rigging on consumer hardware.
+
+---
+
+#### 05 · [**Minority Report Board — Virtual Webcam Canvas**](https://github.com/ravinduanjana99/Minority-Report-Style-Virtual-Webcam)
+`Python` &nbsp;·&nbsp; `OpenCV` &nbsp;·&nbsp; `MediaPipe`
+- **The Idea:** A spatial, touchless virtual webcam canvas where users pinch, drag, scale, and manipulate digital assets in mid-air using hand gestures.
+- **Problem Solved:** Breaks away from rigid mouse-and-keyboard screen sharing during live demos, presentations, and interactive remote collaboration.
+- **Why It Matters:** Explores natural human-computer interaction (HCI) by turning an ordinary webcam into a spatial interface for real-time visual manipulation.
+
+---
+
+#### 06 · [**AI Shadow Duel — Gesture Spell Caster**](https://github.com/ravinduanjana99/AI-Shadow-Duel-Hand-Gesture-Spell-Casting)
+`Python` &nbsp;·&nbsp; `OpenCV` &nbsp;·&nbsp; `MediaPipe`
+- **The Idea:** An interactive computer-vision combat game that recognizes dynamic hand poses in real time to trigger spell-casting mechanics.
+- **Problem Solved:** Transforms passive webcam feeds into responsive, controller-free gameplay without requiring VR headsets or external motion hardware.
+- **Why It Matters:** Demonstrates real-time pose classification, state-machine responsiveness, and low-latency visual feedback loops under live camera conditions.
+
+---
+
+#### 07 · [**Voice-Controlled Slides — Speech-Driven Presenter**](https://github.com/ravinduanjana99/voice_controlled_slides)
+`Python` &nbsp;·&nbsp; `Vosk` &nbsp;·&nbsp; `PyAutoGUI`
+- **The Idea:** A completely offline, hands-free presentation controller powered by local speech recognition to navigate slides via voice commands.
+- **Problem Solved:** Eliminates reliance on physical clickers, internet connectivity, or cloud voice APIs that introduce latency and privacy concerns during live talks.
+- **Why It Matters:** Prioritizes privacy, zero-cost local inference, and presenter freedom—ensuring reliable stage performance even in offline or poor-Wi-Fi venues.
+
+---
+
+#### 08 · [**AI Job Tracker — Resume &amp; Application Analyzer**](https://github.com/ravinduanjana99)
+`MERN` &nbsp;·&nbsp; `JWT` &nbsp;·&nbsp; `Groq API`
+- **The Idea:** A full-stack job application tracker integrated with automated AI resume feedback and MongoDB aggregation analytics.
+- **Problem Solved:** Replaces messy spreadsheets and guesswork during job hunts by centralizing application pipelines and surfacing actionable resume improvements.
+- **Why It Matters:** Pairs secure JWT-authenticated full-stack engineering with fast LLM inference to turn raw application data into measurable career insights.
+
+---
+
+#### 09 · [**Personal Portfolio — Interactive Developer Space**](https://github.com/ravinduanjana99/Personal-Portfolio)
+`React.js` &nbsp;·&nbsp; `Node.js` &nbsp;·&nbsp; `CSS Modules`
+- **The Idea:** A responsive personal developer portfolio built to showcase engineering projects, interactive demos, and direct contact channels.
+- **Problem Solved:** Consolidates scattered repositories and technical background into one cohesive, recruiter-friendly web experience.
+- **Why It Matters:** Reflects attention to frontend craftsmanship, responsive UI, and clear technical communication.
 
 <br/>
 
