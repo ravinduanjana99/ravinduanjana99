@@ -202,11 +202,7 @@ flowchart LR
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ravinduanjana99&theme=github_dark" width="100%" alt="GitHub Contribution Graph &amp; Profile Summary" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=ravinduanjana99&theme=dark&hide_border=true&background=0D1117&ring=FFFFFF&fire=58A6FF&currStreakLabel=E6EDF3" alt="GitHub Streak" />
+<img src="https://ghchart.rshah.org/58A6FF/ravinduanjana99" width="100%" alt="Ravindu Anjana's Real GitHub Contribution Heatmap" />
 
 <br/><br/>
 
