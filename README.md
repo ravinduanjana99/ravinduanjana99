@@ -99,7 +99,7 @@ Previously interned at **Sri Lanka Telecom**, engineering a real-time iOS emotio
 
 | Initiative | Stack &amp; Architecture | Impact &amp; Showcase |
 | :--- | :--- | :--- |
-| **Emotion Recognition iOS App** | `React Native` `FastAPI` `OpenCV` `DeepFace` | Built a real-time multi-face emotion classification pipeline; showcased live at **National AI Expo 2025**. |
+| [**Emotion Recognition iOS App**](https://github.com/ravinduanjana99/faceappbackend) | `React Native` `FastAPI` `OpenCV` `DeepFace` | Built a real-time multi-face emotion classification pipeline; showcased live at **National AI Expo 2025**. |
 | **FTTH Proactive Fault Prediction** | `Python` `ML Forecasting` `Tableau` | Engineered predictive features from telco telemetry for 7-day-ahead fault forecasting and NOC dashboards. |
 | **Gesture Drive** | `Flask` `OpenCV` `MediaPipe` `PyAutoGUI` | Built a real-time vision gesture-control demo featured at **TECHNO 2025**, SLT's flagship tech exhibition. |
 | **Agentic AI Hackathon** | `IBM watsonx Orchestrate` | Designed autonomous multi-agent tool-orchestration workflows in a global competition via **lablab.ai**. |
@@ -120,7 +120,8 @@ Previously interned at **Sri Lanka Telecom**, engineering a real-time iOS emotio
 | System &amp; Stack | The Idea · Problem Solved · Why It Matters |
 | :--- | :--- |
 | [**AERIX**](https://github.com/ravinduanjana99/aerix-ai)<br/><sub>RAG AI Assistant</sub><br/>`React` `FastAPI` `FAISS` `LLAMA-4` `MongoDB` | **Idea:** RAG assistant grounding LLM answers in uploaded PDFs with multi-turn memory.<br/>**Solves:** Eliminates LLM hallucinations and tedious manual searching across dense documents.<br/>**Matters:** Demonstrates production-ready vector search, fast inference, and persistent chat state. |
-| [**Learnly Adventures**](https://github.com/ravinduanjana99/LMS-React-Native-an-Express-Js-App)<br/><sub>Gamified Mobile LMS</sub><br/>`React Native` `TypeScript` `Express.js` `MySQL` | **Idea:** Kid-friendly gamified LMS with visual math quizzes, streak mascot, badges, and story library.<br/>**Solves:** Fixes early-learning engagement gaps and decouples storage via `ILMSService` (`AsyncStorage` → `MySQL`).<br/>**Matters:** Proves clean mobile architecture with 1:1 relational parity and zero-UI-rewrite backend swaps. |
+| [**Learnly Adventures**](https://github.com/ravinduanjana99/LMS-React-Native-an-Express-Js-App)<br/><sub>Offline-First Gamified Kids LMS</sub><br/>`React Native` `TypeScript` `Supabase (RLS)` `Kotlin` `AsyncStorage` | **Idea:** Offline-first gamified Kids LMS with visual math quizzes, streak mascot, multi-account profile isolation, and a custom Android Kotlin `AudioTrack` PCM sound engine.<br/>**Solves:** Fixes early-learning engagement gaps, offline persistence, and multi-child profile isolation without external audio bloat.<br/>**Matters:** Combines React Native CLI + TypeScript with Supabase PostgreSQL Row-Level Security (RLS) and native Kotlin audio synthesis. |
+| [**Service Request Board**](https://github.com/ravinduanjana99/service-request-board)<br/><sub>Full-Stack Job &amp; Trade Board</sub><br/>`Next.js` `TypeScript` `Express.js` `MongoDB Atlas` `Mongoose` | **Idea:** Full-stack marketplace where homeowners post service requests and tradespeople filter, search, and update job statuses (`Open`, `In Progress`, `Closed`).<br/>**Solves:** Replaces fragmented coordination with structured category/status filtering, keyword search, and validated status workflows.<br/>**Matters:** Demonstrates end-to-end TypeScript architecture across Next.js App Router, Express REST APIs, and Mongoose modeling. |
 | [**LankaLens**](https://github.com/ravinduanjana99/LankaLens)<br/><sub>AI Landmark Explorer</sub><br/>`React Native` `FastAPI` `Gemini 2.5` `gTTS` | **Idea:** Mobile companion converting landmark photos into 45-second narrated audio documentaries.<br/>**Solves:** Replaces static text travel guides and fragmented searches with instant hands-free storytelling.<br/>**Matters:** Unifies multimodal vision-language reasoning with speech synthesis for real-time exploration. |
 | [**Hand-Driven Animation**](https://github.com/ravinduanjana99/Real-Time-Hand-Driven-Character-Animation)<br/><sub>Markerless Motion Capture</sub><br/>`Python` `MediaPipe` `Blender API` `UDP` | **Idea:** Real-time markerless mocap streaming webcam hand landmarks over UDP into Blender rigs.<br/>**Solves:** Removes high hardware costs and calibration overhead of mocap gloves or optical suits.<br/>**Matters:** Lowers the barrier for 3D animators, proving consumer webcams can drive live character rigging. |
 | [**Minority Report Board**](https://github.com/ravinduanjana99/Minority-Report-Style-Virtual-Webcam)<br/><sub>Virtual Webcam Canvas</sub><br/>`Python` `OpenCV` `MediaPipe` | **Idea:** Touchless virtual webcam canvas to pinch, drag, scale, and manipulate assets in mid-air.<br/>**Solves:** Breaks away from rigid mouse-and-keyboard screen sharing during live demos and talks.<br/>**Matters:** Explores natural spatial HCI by turning an ordinary webcam into an interactive canvas. |
@@ -128,6 +129,7 @@ Previously interned at **Sri Lanka Telecom**, engineering a real-time iOS emotio
 | [**Voice-Controlled Slides**](https://github.com/ravinduanjana99/voice_controlled_slides)<br/><sub>Speech-Driven Presenter</sub><br/>`Python` `Vosk` `PyAutoGUI` | **Idea:** Offline, hands-free presentation controller navigating slides via local speech recognition.<br/>**Solves:** Eliminates reliance on physical clickers, internet access, or cloud voice APIs on stage.<br/>**Matters:** Guarantees privacy, zero-cost local inference, and reliability in offline venues. |
 | [**AI Job Tracker**](https://github.com/ravinduanjana99)<br/><sub>Resume &amp; Pipeline Analyzer</sub><br/>`MERN` `JWT` `Groq API` | **Idea:** Full-stack job application tracker paired with automated AI resume feedback and analytics.<br/>**Solves:** Replaces messy spreadsheets and guesswork by centralizing pipelines and resume critiques.<br/>**Matters:** Combines JWT-secured full-stack engineering with fast LLM inference for career insights. |
 | [**Personal Portfolio**](https://github.com/ravinduanjana99/Personal-Portfolio)<br/><sub>Interactive Developer Space</sub><br/>`React.js` `Node.js` `CSS Modules` | **Idea:** Responsive personal developer space showcasing engineering work, demos, and contact channels.<br/>**Solves:** Consolidates scattered repositories and background into one cohesive web experience.<br/>**Matters:** Reflects frontend craftsmanship, responsive design, and clear technical communication. |
+| [**Invisible Cloak**](https://github.com/ravinduanjana99/Invicible-Cloak)<br/><sub>Real-Time Chroma-Key Vision</sub><br/>`Python` `OpenCV` `NumPy` | **Idea:** Real-time HSV color-segmentation and background-subtraction effect creating a Harry Potter–style invisibility cloak over webcam video.<br/>**Solves:** Demonstrates live chroma-keying, morphological noise removal, and frame-level masking without green-screen studio gear.<br/>**Matters:** Clean computer vision foundation illustrating real-time pixel compositing in OpenCV. |
 
 <br/>
 
@@ -135,9 +137,9 @@ Previously interned at **Sri Lanka Telecom**, engineering a real-time iOS emotio
 
 ```mermaid
 flowchart LR
-    C["Clients: React · React Native · Blender"] --> A["APIs: FastAPI · Express.js · Flask · UDP"]
+    C["Clients: React · Next.js · React Native · Kotlin · Blender"] --> A["APIs: FastAPI · Express.js · Flask · UDP"]
     A --> I["AI & Vision: LLAMA-4 · Gemini 2.5 · OpenCV · MediaPipe · Vosk"]
-    A --> D["Data & Vector Stores: FAISS · MongoDB · MySQL · AsyncStorage"]
+    A --> D["Data & Vector Stores: Supabase (PostgreSQL + RLS) · FAISS · MongoDB · AsyncStorage"]
 ```
 
 <br/>
